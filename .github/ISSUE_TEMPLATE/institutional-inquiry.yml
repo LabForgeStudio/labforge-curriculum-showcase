@@ -1,0 +1,41 @@
+name: Institutional / LMS Evaluation Inquiry
+description: Request a multi-lab evaluation cartridge (.imscc), syllabus mapping, or department licensing quote.
+title: "[Institutional Inquiry] "
+labels: ["institutional-inquiry"]
+body:
+  - type: input
+    id: institution
+    attributes:
+      label: Institution or Organization Name
+      placeholder: e.g., Worcester Technical High School / Bay Path Community College
+    validations:
+      required: true
+  - type: dropdown
+    id: lms
+    attributes:
+      label: Target LMS or Lab Environment
+      options:
+        - Canvas (.imscc)
+        - Blackboard (.imscc)
+        - Moodle (.imscc)
+        - Standalone Linux / Docker VMs
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: tracks
+    attributes:
+      label: Course Tracks of Interest
+      options:
+        - label: LNX-101 — Linux System Administration & Multi-User Operations
+        - label: NET-101 — Enterprise IPv4/IPv6 Routing & Switching
+        - label: NET-201 — Advanced Network Services
+        - label: SEC-101 — System Hardening & Host Defense
+        - label: SEC-201 — Incident Response & Threat Hunting
+  - type: textarea
+    id: details
+    attributes:
+      label: Seat Count, Timeline, or Custom Track Notes
+      placeholder: Let us know your target semester, approximate student count, or certification alignment goals.
+    validations:
+      required: true
