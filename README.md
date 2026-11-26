@@ -12,6 +12,13 @@ Auto-graded, reproducible hands-on Linux, Networking, and Cyber Defense lab modu
 3. Complete tasks in student_handout.md
 4. Run automated grader: sudo ./test_solution.sh
 
+## Quick Test (Proxmox VE Sandbox VM)
+
+Prefer a snapshot-ready Ubuntu 24.04 LTS virtual machine over Docker?
+
+* **Prebuilt Image (`v1.0.0-sandbox-base`):** [Download `labforge-sandbox-ubuntu-2404-base.qcow2`](https://github.com/LabForgeStudio/labforge-curriculum-showcase/releases/latest)
+* **Setup & Snapshot Reset Guide:** [docs/sandbox-base-vm.md](docs/sandbox-base-vm.md)
+
 ## Full Course Catalog
 * **NET-101:** Enterprise IPv4/IPv6 Routing & Switching (10 Labs)
 * **NET-201:** Advanced Network Services (10 Labs)
@@ -20,9 +27,3 @@ Auto-graded, reproducible hands-on Linux, Networking, and Cyber Defense lab modu
 * **LNX-101:** Linux System Administration & Multi-User Operations
 
 Browse individual lab modules ($9) or institutional course tracks at **[labforgestudio.com](https://labforgestudio.com)**.
-
----
-
-## Proxmox Sandbox Base VM (`labforge-sandbox-ubuntu-2404-base`)
-
-Prefer a full snapshot-ready Ubuntu 24.04 LTS VM instead of Docker? Download the prebuilt image from [GitHub Releases](https://github.com/LabForgeStudio/labforge-curriculum-showcase/releases) and follow [docs/sandbox-base-vm.md](docs/sandbox-base-vm.md).
