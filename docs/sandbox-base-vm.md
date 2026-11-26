@@ -5,8 +5,8 @@ Template: `labforge-sandbox-ubuntu-2404-base` (Ubuntu 24.04 LTS, 2 vCPU, 4 GB RA
 ## Option A: Import Prebuilt Image
 ```bash
 cd /var/lib/vz/template/iso
-wget https://github.com/LabForgeStudio/labforge-platform/releases/download/v1.0.0-sandbox-base/labforge-sandbox-ubuntu-2404-base.qcow2
-wget https://github.com/LabForgeStudio/labforge-platform/releases/download/v1.0.0-sandbox-base/labforge-sandbox-ubuntu-2404-base.qcow2.sha256
+wget https://github.com/LabForgeStudio/labforge-curriculum-showcase/releases/download/v1.0.0-sandbox-base/labforge-sandbox-ubuntu-2404-base.qcow2
+wget https://github.com/LabForgeStudio/labforge-curriculum-showcase/releases/download/v1.0.0-sandbox-base/labforge-sandbox-ubuntu-2404-base.qcow2.sha256
 sha256sum -c labforge-sandbox-ubuntu-2404-base.qcow2.sha256
 qm create 9000 --name labforge-sandbox-ubuntu-2404-base --memory 4096 --cores 2 --net0 virtio,bridge=vmbr0 --scsihw virtio-scsi-single
 qm set 9000 --scsi0 local-lvm:0,import-from=/var/lib/vz/template/iso/labforge-sandbox-ubuntu-2404-base.qcow2,discard=on,iothread=1 --ide2 local-lvm:cloudinit --boot order=scsi0 --serial0 socket --vga serial0 --agent enabled=1

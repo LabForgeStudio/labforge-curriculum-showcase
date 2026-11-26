@@ -20,3 +20,9 @@ Auto-graded, reproducible hands-on Linux, Networking, and Cyber Defense lab modu
 * **LNX-101:** Linux System Administration & Multi-User Operations
 
 Browse individual lab modules ($9) or institutional course tracks at **[labforgestudio.com](https://labforgestudio.com)**.
+
+---
+
+## Proxmox Sandbox Base VM (`labforge-sandbox-ubuntu-2404-base`)
+
+Prefer a full snapshot-ready Ubuntu 24.04 LTS VM instead of Docker? Download the prebuilt image from [GitHub Releases](https://github.com/LabForgeStudio/labforge-curriculum-showcase/releases) and follow [docs/sandbox-base-vm.md](docs/sandbox-base-vm.md).
