@@ -1,4 +1,4 @@
-# LabForge Studio — Turnkey IT, Networking & Cybersecurity Labs
+# LabForge Studio — Turnkey Linux SysAdmin, Enterprise Networking & Cyber Defense Labs
 
 **Production-ready, containerized hands-on labs with automated grading and native Canvas LMS (`.imscc`) packaging.**
 
@@ -21,11 +21,11 @@ Setting up, resetting, and grading hands-on technical labs eats up hours of inst
 
 ## Free Sample Lab (Try Before You Buy)
 
-Test our lab architecture, student documentation, and automated grading scripts directly in your own environment or LMS:
+Test our lab architecture, student documentation, LMS cartridge, and automated grading scripts directly in your own environment or LMS:
 
 | Lab ID | Module Title | Domain | Included Artifacts |
 | :--- | :--- | :--- | :--- |
-| **`LNX-101-01`** | Multi-User Collaboration & SGID | CompTIA Linux+ / RHCSA | [`labforge-sample-lnx-101.tar.gz`](labforge-sample-lnx-101.tar.gz), [`samples/lnx-101-lab-01/`](samples/lnx-101-lab-01/), Automated Grader |
+| **`LNX-101-01`** | Multi-User Collaboration & SGID | CompTIA Linux+ / RHCSA | [`labforge-sample-lnx-101.tar.gz`](labforge-sample-lnx-101.tar.gz), [`lnx-101-sample.imscc`](lnx-101-sample.imscc), [`samples/lnx-101-lab-01/`](samples/lnx-101-lab-01/) |
 
 ### Sandbox Base VM (Optional)
 
@@ -75,14 +75,18 @@ MODULE-ID/
 ├── setup.sh               # Idempotent environment provisioning script
 ├── test_solution.sh       # Automated verification & scoring script
 └── export/
-    └── MODULE-ID.imscc    # Ready-to-import LMS Common Cartridge
+    ├── instructor_key.pdf # Reference solution & grading guide
+    ├── rubric.pdf         # Competency assessment rubric
+    └── student_handout.pdf# Printable student lab guide
 ```
+
+*(Each module also ships with a pre-built `.imscc` Common Cartridge for direct LMS import.)*
 
 ---
 
 ## Licensing & Institutional Use
 
-- **Free Showcase Sample:** The sample lab in this repository is free to evaluate, run locally, and import into your LMS for classroom or internal team testing.
+- **Free Showcase Sample:** The sample lab and `.imscc` cartridge in this repository are free to evaluate, run locally, and import into your LMS for classroom or internal team testing.
 - **Commercial & Institutional Bundles:** Full catalog bundles include unlimited student/technician seat usage within your school, training organization, or MSP.
 
 Questions about custom LMS integrations, bulk institutional licensing, or MSP onboarding tracks? Visit **[labforgestudio.com](https://labforgestudio.com)**.
